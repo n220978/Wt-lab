@@ -1,0 +1,18 @@
+*{
+    background-color:pink;
+    align-items:center;
+}
+.audio{
+    padding-left:500px;
+}
+.video{
+    padding-left:450px;
+    width:400px;
+    height:600px;
+}
+.content{
+    display:flex;
+}
+h1{
+    color:darkblue;
+}
